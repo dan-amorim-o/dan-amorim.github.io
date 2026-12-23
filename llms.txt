@@ -1,18 +1,41 @@
 # Daniel Amorim de Oliveira
 
-> Daniel Amorim is a product analytics and applied AI leader based in Lisbon, Portugal. He leads Core Product Analytics at Tripadvisor. His formal title is Product Data Analysis Manager.
+> Product Analytics Leader specialising in experimentation and applied AI. Leads Product Analytics at Tripadvisor, based in Lisbon, Portugal. EU and Brazilian citizen. Contact: dan.amorim.o@gmail.com
 
-His work combines international team leadership, experimentation, SQL, Python, Snowflake, and reusable AI analytics workflows. Previous employers include OLX Group, Uber, Itaú Unibanco, Banco Votorantim, and EY.
+## Summary
 
-## Profile and selected work
+Product analytics leader with 14+ years in analytics, data science and financial services. Leads Product Analytics at Tripadvisor, from experimentation and metric design to deep-dive analysis and AI-powered self-service. Scaled an international team from 3 to 10 analysts across 3 countries (90% retention) and built the AI analytics toolkit now offered company-wide. Hands-on in SQL, Python and large language model (LLM) tooling. Formal title: Product Data Analysis Manager.
 
-- [Professional profile](https://danielamorim.com/): Current experience, leadership approach, education, and contact details.
-- [AI analytics toolkit](https://danielamorim.com/#ai-analytics-toolkit): Reusable workflows for SQL, dashboards, experiment readouts, and metric diagnostics.
-- [AI product measurement](https://danielamorim.com/#ai-product-measurement): Customer behaviour, experimentation, and AI travel planning.
-- [Analytics leadership](https://danielamorim.com/#analytics-leadership): Scaling a team from 3 to 10 analysts across three countries.
-- [CV](https://danielamorim.com/Resume_Daniel_Amorim.pdf): Full career history.
+## Selected impact
 
-## Professional profiles
+- Experimentation programme delivering 10+ A/B tests monthly with a win rate above 25%; winning tests lifted conversion and engagement by 1–5%.
+- Created Tripadvisor's AI analytics plugin: 12 reusable skills for Claude and Codex that answer data questions, read and size A/B tests, diagnose metric changes and build dashboards. Grounded in about 170 documented metrics across 12 domains; answered all 31 core benchmark questions correctly, against an 18% pass rate without it. Cut analytical work from weeks to hours.
+- Automated metric monitoring and data validation, cutting weekly investigation time by 75%, from 16 to 4 hours.
+- Founded a searchable knowledge base of 200+ past analyses.
+- At Itaú Unibanco, delivered $10M+ in annual profit impact through credit-risk models using 100M+ rows and 10K+ features.
 
-- [LinkedIn](https://www.linkedin.com/in/daniel-amorim-de-oliveira)
-- [GitHub](https://github.com/dan-amorim-o)
+## Experience
+
+- Tripadvisor — Product Data Analysis Manager (Mar 2024–present), Lisbon. Lead Product Analytics; manage analysts up to Manager level; hiring, performance management, capacity planning; monthly business reviews with Product, Data and Engineering leaders.
+- Tripadvisor — Lead Data Analyst (Jul 2022–Feb 2024), Lisbon.
+- OLX Group — Regional Data Analyst Specialist (Oct 2019–Jul 2022). Growth, marketing and monetisation analytics across Bulgaria, Portugal and Romania; attribution and incrementality frameworks.
+- Uber — Marketing Insights Manager (Dec 2018–Aug 2019), São Paulo. A/B tests and causal-impact studies.
+- Itaú Unibanco — Senior Data Scientist / Data Scientist (Apr 2014–Dec 2018), São Paulo. Credit-risk machine learning, Python/Spark pipelines.
+- Earlier: Banco Votorantim (risk audit), EY (advisory).
+
+## Skills
+
+Product, growth and monetisation analytics; A/B testing and experimentation; causal inference, incrementality and attribution; metric and KPI design; funnel, cohort and retention analysis; tracking design and data quality; LLM agents, LLM evaluation and self-service analytics; Claude Code, Codex, Cursor, OpenAI APIs; SQL, Python, Snowflake, BigQuery, Spark, Streamlit, Tableau, Looker, Google Analytics, Git; team building, hiring, coaching, performance management, executive stakeholder management.
+
+## Education and languages
+
+- MBA in Financial Engineering, Universidade de São Paulo (2015)
+- BSc in Physics with qualification in Astronomy, Universidade de São Paulo (2012)
+- Portuguese native, English fluent, Spanish intermediate, French basic
+
+## Links
+
+- Website: https://danielamorim.com/
+- CV (PDF): https://danielamorim.com/Resume_Daniel_Amorim.pdf
+- LinkedIn: https://www.linkedin.com/in/daniel-amorim-de-oliveira
+- GitHub: https://github.com/dan-amorim-o
